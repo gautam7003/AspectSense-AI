@@ -79,3 +79,8 @@ streamlit run app.py
 ---
 
 Built by Gautam Mishra — MCA (AI & ML), Chandigarh University · [LinkedIn](https://www.linkedin.com/in/gautam-mishra-pm/)
+
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
